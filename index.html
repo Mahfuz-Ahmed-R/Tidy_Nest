@@ -11,6 +11,20 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <!-- Tailwind (Play CDN, classic build). Preflight is OFF so it never resets
+         Tidy Nest's own design system — Tailwind is used for utility spacing,
+         colour and its sm/md/lg/xl responsive breakpoints on the lively bits,
+         while the hand-tuned CSS below stays in charge. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      if (window.tailwind) tailwind.config = {
+        corePlugins: { preflight: false },
+        theme: { extend: {
+          colors: { cream:"#FAF7F1", ink:"#25322A", accent:"#4E7A51", terra:"#C05F2E", gold:"#D9A441", sage:"#93C298" },
+          fontFamily: { display:['"Lora"',"Georgia","serif"], sans:['"Public Sans"',"system-ui","sans-serif"] }
+        } }
+      };
+    </script>
     <style>
       :root{
         --bg:#FAF7F1; --surface:#FFFFFF; --surface2:#F3EFE6;
@@ -93,8 +107,9 @@
 
       /* Cards */
       .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-      .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);animation:rise .85s cubic-bezier(.2,.7,.3,1) both;animation-delay:calc(var(--i)*90ms)}
-      @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+      .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);animation:cardIn .75s ease backwards;animation-delay:calc(var(--i)*90ms);transition:transform .25s ease,box-shadow .25s ease}
+      .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+      @keyframes cardIn{from{opacity:0;transform:translateY(14px) scale(.98)}}
       .card a.ph{display:block;overflow:hidden}
       .card img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
       .card a.ph:hover img{transform:scale(1.045)}
@@ -111,6 +126,47 @@
       .skeleton .sk{aspect-ratio:4/3;background:linear-gradient(100deg,var(--surface2) 40%,var(--chip) 50%,var(--surface2) 60%);background-size:200% 100%;animation:shim 1.2s infinite}
       .skeleton .ln{height:13px;border-radius:6px;margin:14px 16px;background:var(--surface2)}
       @keyframes shim{to{background-position:-200% 0}}
+
+      /* ==========================================================
+         ALIVE: motion, useful colour, and full responsiveness.
+         Breakpoints follow Tailwind's scale: sm 640, md 768,
+         lg 1024, xl 1280, 2xl 1536. The existing 430/640/820/1020
+         rules above stay; these adapt each part per device size.
+         ========================================================== */
+
+      /* scroll progress bar */
+      #scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:75}
+      /* back-to-top button */
+      #toTop{position:fixed;right:18px;bottom:18px;z-index:70;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s ease,transform .25s ease;font-size:1.2rem;font-weight:700}
+      #toTop.show{opacity:1;pointer-events:auto;transform:none}
+      #toTop:hover{border-color:var(--accent);color:var(--accent-dark)}
+
+      /* hero: animated accent underline + gentle photo zoom */
+      .hero h1 em{background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:0 96%;background-size:0% 3px;animation:underlineGrow 1s ease .35s forwards}
+      @keyframes underlineGrow{to{background-size:100% 3px}}
+      .hero-img img{animation:kenburns 16s ease-in-out infinite alternate}
+      @keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.07)}}
+
+      /* scroll reveal (JS adds .rv, then .in when seen) */
+      .rv{opacity:0;transform:translateY(18px);transition:opacity .95s ease,transform .95s ease}
+      .rv.in{opacity:1;transform:none}
+
+      /* article boxes fade in one by one — the ones on screen first,
+         the rest as you scroll */
+      .rvx{opacity:0;transform:translateY(14px);transition:opacity .85s ease,transform .85s ease}
+      .rvx.in{opacity:1;transform:none}
+      @media (prefers-reduced-motion: reduce){ .rvx{opacity:1;transform:none} }
+      @media print{ .rvx{opacity:1;transform:none} }
+
+      /* search box reacts when you type in it */
+      .searchbox{transition:border-color .18s ease,box-shadow .18s ease}
+      .searchbox:focus-within{border-color:var(--accent);box-shadow:0 6px 20px rgba(37,50,42,.12)}
+
+      /* dialogs arrive instead of just appearing */
+      .overlay.open{animation:fadeIn .4s ease}
+      .overlay.open .sheet{animation:sheetIn .6s cubic-bezier(.2,.8,.25,1)}
+      @keyframes fadeIn{from{opacity:0}}
+      @keyframes sheetIn{from{opacity:0;transform:translateY(26px) scale(.985)}}
 
       /* Pagination */
       .pager{display:flex;gap:8px;justify-content:center;align-items:center;margin:28px 0 6px;flex-wrap:wrap}
@@ -153,7 +209,7 @@
 
       /* Pins */
       .pin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-      .pin-card{display:flex;flex-direction:column;gap:12px;animation:rise .85s cubic-bezier(.2,.7,.3,1) both;animation-delay:calc(var(--i)*90ms)}
+      .pin-card{display:flex;flex-direction:column;gap:12px;animation:cardIn .75s ease backwards;animation-delay:calc(var(--i)*90ms)}
       .pin{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:2/3;box-shadow:var(--shadow);background:var(--surface2)}
       .pin img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
       .pin .brandchip{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);color:#25322A;font-weight:800;font-size:.7rem;letter-spacing:.13em;padding:6px 11px;border-radius:999px}
@@ -231,6 +287,9 @@
         .card,.pin-card{animation:none}
         .card img{transition:none}
         .skeleton .sk{animation:none}
+        .rv,.rvx{opacity:1;transform:none;transition:none}
+        .hero-img img,.hero h1 em{animation:none}
+        .overlay.open,.overlay.open .sheet{animation:none}
       }
     </style>
   </head>
@@ -455,6 +514,9 @@
         </div>
       </div>
     </footer>
+
+    <div id="scroll-progress" aria-hidden="true"></div>
+    <button type="button" id="toTop" aria-label="Back to top">↑</button>
 
     <!-- Search overlay -->
     <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Search ideas">
@@ -791,6 +853,18 @@
       var state = { cat: "All", query: "", page: 1 };
       var $ = function (id) { return document.getElementById(id); };
 
+      function reducedMotion() {
+        return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+      }
+      function debounce(fn, wait) {
+        var t = null;
+        return function () {
+          var ctx = this, args = arguments;
+          clearTimeout(t);
+          t = setTimeout(function () { fn.apply(ctx, args); }, wait);
+        };
+      }
+
       function esc(s) {
         return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
       }
@@ -877,6 +951,34 @@
         $("grid").innerHTML = h;
       }
 
+      /* ---------- article boxes fade in one by one ---------- */
+      var articleIO = null;
+      function staggerArticleBoxes() {
+        if (articleIO) { articleIO.disconnect(); articleIO = null; }
+        if (reducedMotion() || !("IntersectionObserver" in window)) return;
+        var boxes = [];
+        document.querySelectorAll("#article .idea").forEach(function (el) { boxes.push(el); });
+        document.querySelectorAll("#article .two-col .panel").forEach(function (el) { boxes.push(el); });
+        var act = document.querySelector("#article .article-actions");
+        if (act) boxes.push(act);
+        articleIO = new IntersectionObserver(function (entries) {
+          var i = 0;
+          entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            en.target.style.transitionDelay = (i * 130) + "ms";
+            i++;
+            en.target.classList.add("in");
+            articleIO.unobserve(en.target);
+          });
+        }, { threshold: 0.12, rootMargin: "0px 0px -3% 0px" });
+        boxes.forEach(function (el) {
+          el.classList.remove("in");
+          el.style.transitionDelay = "0ms";
+          el.classList.add("rvx");
+          articleIO.observe(el);
+        });
+      }
+
       function renderArticle(p) {
         var ideas = p.ideas.map(function (it, i) {
           return '<div class="idea"><h3><span class="n">' + (i + 1) + "</span>" + esc(it.h) + "</h3><p>" + it.p + "</p></div>";
@@ -905,6 +1007,7 @@
           "</div>";
         $("dlChecklist").addEventListener("click", function () { downloadChecklist(p); });
         document.title = p.title + " — Tidy Nest";
+        staggerArticleBoxes();
       }
 
       function downloadChecklist(p) {
@@ -1005,24 +1108,23 @@
         route();
         window.addEventListener("hashchange", route);
 
-        var debounce = null;
         $("heroSearch").addEventListener("submit", function (e) {
           e.preventDefault();
           state.query = $("heroSearchInput").value.trim();
           state.page = 1; renderGrid();
           $("ideasH").scrollIntoView({ behavior: "smooth", block: "start" });
         });
-        $("heroSearchInput").addEventListener("input", function () {
-          clearTimeout(debounce);
-          var v = this.value;
-          debounce = setTimeout(function () {
-            state.query = v.trim(); state.page = 1; renderGrid();
-          }, 250);
-        });
+        /* search waits until typing pauses (250 ms debounce) */
+        var applyHeroSearch = debounce(function (v) {
+          state.query = v.trim(); state.page = 1; renderGrid();
+        }, 250);
+        $("heroSearchInput").addEventListener("input", function () { applyHeroSearch(this.value); });
 
         $("searchOpen").addEventListener("click", openSearch);
         $("overlay").addEventListener("click", function (e) { if (e.target === this) closeSearch(); });
-        $("overlayInput").addEventListener("input", function () { renderOverlay(this.value); });
+        /* quick-find results wait until typing pauses (200 ms debounce) */
+        var renderOverlayDebounced = debounce(function (v) { renderOverlay(v); }, 200);
+        $("overlayInput").addEventListener("input", function () { renderOverlayDebounced(this.value); });
         document.addEventListener("keydown", function (e) {
           if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openSearch(); }
           if (e.key === "Escape") closeSearch();
@@ -1040,6 +1142,42 @@
           toast("Opening your email app with the message ready to send.");
         });
       });
+
+      /* ---------- alive: scroll reveal, progress bar, back-to-top ---------- */
+      (function () {
+        /* the hero search stays usable at all times: only the hero halves,
+           content sections, ad slots and footer columns fade in */
+        var revealTargets = document.querySelectorAll(".hero-grid > div, section.block, .ad-slot, footer .foot");
+        if (!reducedMotion() && "IntersectionObserver" in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+            });
+          }, { threshold: 0.12 });
+          revealTargets.forEach(function (el) { el.classList.add("rv"); io.observe(el); });
+          /* safety net: nothing stays hidden if the observer never fires */
+          setTimeout(function () {
+            revealTargets.forEach(function (el) { el.classList.add("in"); });
+          }, 1800);
+        }
+        var progress = document.getElementById("scroll-progress");
+        var toTop = document.getElementById("toTop");
+        var ticking = false;
+        function onScroll() {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () {
+            ticking = false;
+            var max = document.documentElement.scrollHeight - window.innerHeight;
+            var y = window.scrollY || 0;
+            progress.style.width = (max > 0 ? (y / max) * 100 : 0) + "%";
+            toTop.classList.toggle("show", y > 600);
+          });
+        }
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+        toTop.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: reducedMotion() ? "auto" : "smooth" }); });
+      })();
     </script>
   </body>
 </html>

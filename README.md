@@ -8,7 +8,7 @@ Small-space and renter-friendly home organisation ideas, declutter checklists an
 
 ## What's inside
 
-- 10 launch posts — small bedroom and closet organisation, pantry on a budget, under-bed storage, kitchen drawers, rental-friendly ideas, bathroom organisation, daily and Sunday reset routines
+- 12 posts — small bedroom and closet organisation, pantry on a budget, under-bed storage, kitchen drawers, rental-friendly ideas, bathroom organisation, daily, nightly and Sunday reset routines
 - Search, filters and deep links to every post
 - Fully responsive — made for phones first
 - Google AdSense ready

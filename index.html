@@ -322,11 +322,12 @@
       .adm-btns{display:flex;gap:8px;flex-shrink:0}
       .adm-field{margin-bottom:14px}
       .adm-field label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px}
-      .adm-field input,.adm-field select,.adm-field textarea{width:100%;padding:10px 12px;border:1px solid var(--line,#d6d0c4);border-radius:10px;font:inherit;background:#fff}
+      .adm-field input,.adm-field select,.adm-field textarea{width:100%;padding:10px 12px;border:1px solid var(--line,#d6d0c4);border-radius:10px;font:inherit;background:var(--surface,#fff);color:var(--ink,#25322A)}
       .adm-grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
       @media(max-width:640px){.adm-grid2{grid-template-columns:1fr}}
       .adm-err{color:#b91c1c;background:#fef2f2;border:1px solid #fecaca;padding:10px 12px;border-radius:10px;margin-bottom:14px;font-size:.9rem}
       .adm-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:10px;border:1px solid transparent;font:inherit;font-weight:600;cursor:pointer;background:var(--accent,#2d6a4f);color:#fff}
+      @media(prefers-color-scheme:dark){.adm-btn{color:#131915}}
       .adm-btn.ghost{background:transparent;border-color:var(--line,#d6d0c4);color:inherit}
       .adm-btn.danger{background:#dc2626;color:#fff}
       .adm-btn.sm{padding:6px 12px;font-size:.85rem}
@@ -532,7 +533,7 @@
             <form id="adm-login" style="max-width:400px">
               <p style="color:var(--ink-soft,#666)">Sign in with your Supabase account to add, edit, or delete posts.</p>
               <div id="adm-login-error" class="adm-err" hidden></div>
-              <div class="adm-field"><label for="adm-email">Email</label><input id="adm-email" type="email" required value="mahfuz@gmail.com" /></div>
+              <div class="adm-field"><label for="adm-email">Email</label><input id="adm-email" type="email" required /></div>
               <div class="adm-field"><label for="adm-password">Password</label><input id="adm-password" type="password" required /></div>
               <button type="submit" class="adm-btn" id="adm-login-btn">Sign in</button>
             </form>
@@ -544,7 +545,7 @@
                   <button type="button" class="adm-btn ghost" id="adm-logout">Sign out</button>
                 </div>
               </div>
-              <form id="admin-form" class="adm-card" style="background:#fff" hidden>
+              <form id="admin-form" class="adm-card" hidden>
                 <h2 id="adm-form-title" style="margin-top:0">Add post</h2>
                 <div id="af-error" class="adm-err" hidden></div>
                 <div class="adm-grid2">

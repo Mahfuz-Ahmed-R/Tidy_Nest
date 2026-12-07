@@ -1,0 +1,22 @@
+# Tidy Nest
+
+> Small-space and renter-friendly home organization ideas, declutter checklists and reset routines. One room, one budget, clear steps and exact sizes.
+
+## Posts
+
+- [21 Small Bedroom Organization Ideas That Actually Work in Under 500 Sq Ft](https://tidynest-kappa.vercel.app/post/small-bedroom-organization/)
+- [The 10-Minute Daily Reset: A Room-by-Room Checklist That Keeps Your Home Tidy](https://tidynest-kappa.vercel.app/post/10-minute-daily-reset/)
+- [Pantry Organization on a Budget: 15 Ideas Under $25 (With Measurements)](https://tidynest-kappa.vercel.app/post/pantry-organization-budget/)
+- [Small Closet Organization: 19 Ideas for Renters With No Extra Space](https://tidynest-kappa.vercel.app/post/small-closet-organization/)
+- [How to Declutter Your Home Fast: The 30-Day Room-by-Room Challenge](https://tidynest-kappa.vercel.app/post/declutter-home-fast-30-day/)
+- [Under-Bed Storage Ideas: 12 Systems for Seasonal Clothes, Shoes & Bedding](https://tidynest-kappa.vercel.app/post/under-bed-storage-ideas/)
+- [Kitchen Drawer Organization: The Exact Dividers That Fit Standard Drawers](https://tidynest-kappa.vercel.app/post/kitchen-drawer-organization/)
+- [Rental-Friendly Organization: 17 No-Drill Ideas for Apartments](https://tidynest-kappa.vercel.app/post/rental-friendly-organization/)
+- [Bathroom Organization for Small Bathrooms: 14 Ideas That Hide the Clutter](https://tidynest-kappa.vercel.app/post/bathroom-organization-small/)
+- [The Sunday Reset Routine: A Printable Checklist for a Calm Week](https://tidynest-kappa.vercel.app/post/sunday-reset-routine/)
+- [The 15-Minute Sunday Reset for Small Apartments [Checklist]](https://tidynest-kappa.vercel.app/post/sunday-reset-15-minute-checklist/)
+- [The Closing Shift: 15-Minute Nightly Reset for Renters](https://tidynest-kappa.vercel.app/post/closing-shift-nightly-reset/)
+
+## More
+
+- [Sitemap](https://tidynest-kappa.vercel.app/sitemap.xml)

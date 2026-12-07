@@ -11,6 +11,9 @@
 <meta property="og:description" content="The biggest free storage space in a small home is under your bed. Here is how to use all of it — and actually find things again.">
 <meta property="og:url" content="https://tidynest-kappa.vercel.app/post/under-bed-storage-ideas/">
 <meta property="og:image" content="https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/tidy-nest-images/underbed.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3076310103347341" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
@@ -35,33 +38,82 @@
 }
 </script>
 <style>
-  body { margin: 0; background: #FAF7F2; color: #25322A;
-         font-family: Georgia, 'Times New Roman', serif; line-height: 1.7; }
-  header { background: #B85C38; color: #fff; padding: 14px 20px; }
-  header a { color: #fff; text-decoration: none; font-weight: bold; font-size: 1.2rem; font-family: system-ui, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 26px 20px 52px; }
-  h1 { font-size: 2rem; line-height: 1.25; margin: 0.4em 0 0.3em; }
-  h2, h3 { color: #B85C38; margin-top: 1.5em; font-family: system-ui, sans-serif; }
-  .meta { color: #5c635e; font-family: system-ui, sans-serif; font-size: 0.92rem; margin-bottom: 1.2em; }
-  img.hero { width: 100%; max-height: 440px; object-fit: cover; border-radius: 12px; display: block; margin-bottom: 1.4em; }
-  ul, ol { padding-left: 1.4em; }
-  li { margin-bottom: 0.45em; }
-  table { width: 100%; border-collapse: collapse; margin: 1.2em 0; font-family: system-ui, sans-serif; font-size: 0.95rem; }
-  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #ddd; }
-  a.back { color: #B85C38; font-family: system-ui, sans-serif; font-weight: 600; text-decoration: none; }
-  footer { text-align: center; color: #5c635e; padding: 24px; border-top: 1px solid #e2ddd5; font-family: system-ui, sans-serif; font-size: 0.9rem; }
-  footer a { color: #B85C38; }
+
+  :root{
+    --bg:#FAF7F1; --surface:#FFFFFF; --surface2:#F3EFE6;
+    --ink:#25322A; --muted:#5D6C60; --line:#E4DCCE;
+    --accent:#4E7A51; --accent-ink:#FFFFFF; --accent-soft:#E6EFE3;
+    --shadow:0 10px 30px rgba(37,50,42,.10); --radius:14px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131915; --surface:#1D2620; --surface2:#232E26;
+      --ink:#EDF3EC; --muted:#A9B8AC; --line:#2E3B31;
+      --accent:#93C298; --accent-ink:#131915; --accent-soft:#26362A;
+      --shadow:0 10px 30px rgba(0,0,0,.45);
+    }
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--ink);
+        font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif; font-size:16px; line-height:1.68; -webkit-font-smoothing:antialiased; }
+  header.site{ position:sticky; top:0; z-index:40; background:color-mix(in srgb, var(--bg) 90%, transparent);
+               backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .head-in{ max-width:1180px; margin:0 auto; padding:11px 20px; display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .brand{ display:flex; align-items:center; gap:11px; text-decoration:none; color:var(--ink); }
+  .brand-mark{ width:38px; height:38px; border-radius:50%; background:var(--accent); color:var(--accent-ink);
+                display:grid; place-items:center; font-weight:800; font-size:1rem; flex:none; }
+  .brand-name{ font-family:"Lora",Georgia,serif; font-weight:700; font-size:1.25rem; display:block; line-height:1.1; }
+  .brand-tag{ font-size:.78rem; color:var(--muted); display:block; }
+  nav.top{ margin-left:auto; display:flex; gap:4px; flex-wrap:wrap; }
+  nav.top a{ color:var(--ink); text-decoration:none; font-weight:600; font-size:.92rem; padding:8px 12px; border-radius:9px; }
+  nav.top a:hover{ background:var(--surface2); }
+  main{ max-width:800px; margin:0 auto; padding:28px 20px 56px; }
+  .back{ display:inline-block; color:var(--accent); text-decoration:none; font-weight:700; margin-bottom:14px; }
+  .pill{ display:inline-block; background:var(--accent-soft); color:var(--accent); font-weight:700;
+          font-size:.82rem; padding:4px 12px; border-radius:999px; margin-bottom:10px; }
+  h1{ font-family:"Lora",Georgia,serif; font-size:clamp(1.85rem,4vw,2.5rem); line-height:1.18; margin:0 0 10px; }
+  .meta{ color:var(--muted); font-size:.92rem; margin:0 0 18px; }
+  img.hero{ width:100%; max-height:440px; object-fit:cover; border-radius:var(--radius); box-shadow:var(--shadow); display:block; margin-bottom:22px; }
+  article.card{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+                 padding:26px 28px; box-shadow:var(--shadow); }
+  article.card h2, article.card h3{ font-family:"Lora",Georgia,serif; color:var(--accent); margin:1.45em 0 0.45em; line-height:1.25; }
+  article.card h2:first-child{ margin-top:0; }
+  article.card p.lede{ font-size:1.08rem; color:var(--muted); margin-top:0; }
+  ul, ol{ padding-left:1.35em; }
+  li{ margin-bottom:0.5em; }
+  ul.checklist{ list-style:none; padding-left:0; }
+  ul.checklist li::before{ content:"✓ "; color:var(--accent); font-weight:800; }
+  .callout{ background:var(--surface2); border-left:4px solid var(--accent); padding:14px 16px; border-radius:8px; margin-top:1.4em; }
+  table{ width:100%; border-collapse:collapse; margin:1.2em 0; font-size:.95rem; }
+  th, td{ text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); }
+  th{ background:var(--surface2); font-weight:700; }
+  .swatches{ display:flex; flex-wrap:wrap; gap:10px; margin:1em 0; }
+  .swatch{ display:inline-flex; align-items:center; gap:7px; background:var(--surface2); padding:5px 11px; border-radius:999px; font-size:.88rem; }
+  .swatch i{ width:14px; height:14px; border-radius:50%; display:inline-block; border:1px solid rgba(0,0,0,.15); }
+  footer.site{ text-align:center; color:var(--muted); padding:28px 20px; border-top:1px solid var(--line); font-size:.9rem; }
+  footer.site a{ color:var(--accent); text-decoration:none; font-weight:600; }
+  @media (max-width:640px){ article.card{ padding:20px 18px; } }
 </style>
 </head>
 <body>
-<header><a href="/">Tidy Nest</a></header>
+<header class="site">
+  <div class="head-in">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">TN</span>
+      <span><span class="brand-name">Tidy Nest</span><span class="brand-tag">Small space · Big calm</span></span>
+    </a>
+    <nav class="top" aria-label="Main"><a href="/">Ideas</a><a href="/#about">About</a><a href="/#privacy">Privacy</a><a href="/#contact">Contact</a></nav>
+  </div>
+</header>
 <main>
-  <p><a class="back" href="/">&larr; Back to Tidy Nest</a></p>
+  <a class="back" href="/">&larr; Back to Tidy Nest</a>
+  <div><span class="pill">Small Spaces</span></div>
   <h1>Under-Bed Storage Ideas: 12 Systems for Seasonal Clothes, Shoes &amp; Bedding</h1>
-  <p class="meta">By Mahfuz Ahmed &middot; Small Spaces &middot; Published 2026-12-02</p>
+  <p class="meta">By Mahfuz Ahmed &middot; Published 2026-12-02 &middot; Updated 2026-12-07</p>
   <img class="hero" src="https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/tidy-nest-images/underbed.jpg" alt="Fabric storage boxes on wheels pulled out from under a bed, one open showing folded clothes">
-  <p><strong>The biggest free storage space in a small home is under your bed. Here is how to use all of it — and actually find things again.</strong></p>
-  <p>Under a double bed there is room for roughly 8–10 storage boxes. Most homes use it for dust. Used well, it holds everything seasonal — winter clothes, spare bedding, guest towels — and frees a whole wardrobe shelf.</p>
+  <article class="card">
+    <p class="lede"><strong>The biggest free storage space in a small home is under your bed. Here is how to use all of it — and actually find things again.</strong></p>
+    <p>Under a double bed there is room for roughly 8–10 storage boxes. Most homes use it for dust. Used well, it holds everything seasonal — winter clothes, spare bedding, guest towels — and frees a whole wardrobe shelf.</p>
 <h2>Measure the height first</h2>
 <p>Slide a book under the bed frame and measure the gap. Most frames give 5–7 in (13–18 cm). Buy boxes at least 1 in shorter than the gap, or they will scrape and stick.</p>
 <h2>Wheels or handles — never neither</h2>
@@ -88,7 +140,7 @@
 <li><strong>Vacuum bags ×3</strong> — Large, 31 × 24 in (80 × 60 cm)</li>
 <li><strong>Labels</strong> — Big enough to read from standing</li>
 </ul>
-<h2>Quick checklist</h2><ul>
+<h2>Quick checklist</h2><ul class='checklist'>
 <li>Measure the height under the bed</li>
 <li>Empty and vacuum the space</li>
 <li>Sort: seasonal, bedding, shoes, guest kit</li>
@@ -97,12 +149,12 @@
 <li>Label every box on the outward end</li>
 <li>Slide boxes around the edges you can reach</li>
 </ul>
-<p><strong>Tip:</strong> Photograph the layout before you slide the boxes in. Next season, the photo tells you which box holds the winter coats — no pulling everything out.</p>
-  <hr style="margin:2em 0;border:0;border-top:1px solid #e2ddd5">
-  <p><a class="back" href="/">&larr; Browse all guides on Tidy Nest</a></p>
+<div class='callout'><strong>Tip:</strong> Photograph the layout before you slide the boxes in. Next season, the photo tells you which box holds the winter coats — no pulling everything out.</div>
+  </article>
+  <p style="margin-top:24px"><a class="back" href="/">&larr; Browse all guides on Tidy Nest</a></p>
 </main>
-<footer>
-  Tidy Nest &middot; Small-space &amp; renter-friendly home organization<br>
+<footer class="site">
+  <strong>Tidy Nest</strong> &middot; Small-space and renter-friendly home organization: clear steps, exact sizes, honest prices, and a free checklist in every post.<br>
   <a href="/#about">About</a> &middot; <a href="/#privacy">Privacy Policy</a> &middot; <a href="/#contact">Contact (jhonskaul527@gmail.com)</a>
 </footer>
 </body>

@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
+import { CountUp, HeroSlideshow, type SlideItem } from "@/components/MotionPrimitives";
 import { CATEGORIES, type Post } from "@/lib/supabase";
 
 const PER_PAGE = 12;
@@ -59,28 +61,52 @@ export function Explorer({ posts }: ExplorerProps) {
     (query ? ` for “${query}”` : "") +
     (cat !== "All" ? ` in ${cat}` : "");
 
+  const slides: SlideItem[] = [
+    {
+      src: "/hero.jpg",
+      alt: "Bright, calm living room with tidy built-in shelves, woven baskets and folded textiles",
+      caption: "Living Room Shelves — 10-Min Daily Reset",
+    },
+    ...posts
+      .filter((p) => Boolean(p.img))
+      .slice(0, 3)
+      .map((p) => ({
+        src: p.img,
+        alt: p.alt || p.title,
+        caption: p.title,
+        href: `/post/${p.slug}`,
+      })),
+  ];
+
   return (
     <>
       <div className="wrap hero">
         <div className="hero-grid">
-          <div>
-            <h1>
+          <div className="hero-copy">
+            <p className="hero-kicker fade-up" style={{ animationDelay: "0.05s" }}>
+              ARCHITECTURAL HOME INDEX · RENTER-FRIENDLY
+            </p>
+            <h1 className="fade-up" style={{ animationDelay: "0.12s" }}>
               A small home can still feel <em>calm and roomy.</em>
             </h1>
-            <p className="lede">
+            <p className="lede fade-up" style={{ animationDelay: "0.2s" }}>
               Tidy Nest is home organization for real life: small flats, rented rooms, and tight
-              budgets. Every idea comes with clear steps, exact sizes, and a free printable
-              checklist. It all runs on one simple system —{" "}
-              <strong>The 15-Minute Renter Reset</strong>: 15 minutes a night, 15 minutes on
-              Sunday, and a home that stays tidy without drilling, damage, or a big budget.
+              budgets. Every guide comes with exact dimensions and a printable checklist — powered
+              by <strong>The 15-Minute Renter Reset</strong>, without drilling or damage.
             </p>
-            <ul className="hero-points">
+            <ul className="hero-points fade-up" style={{ animationDelay: "0.28s" }}>
               <li>Small spaces first</li>
-              <li>Renter-friendly, no drilling</li>
-              <li>Most ideas under $25</li>
-              <li>Free checklist in every post</li>
+              <li>No drilling required</li>
+              <li>Most under $25</li>
+              <li>Free checklists</li>
             </ul>
-            <form className="searchbox" id="heroSearch" role="search" onSubmit={handleSearchSubmit}>
+            <form
+              className="searchbox fade-up"
+              id="heroSearch"
+              role="search"
+              onSubmit={handleSearchSubmit}
+              style={{ animationDelay: "0.34s" }}
+            >
               <input
                 type="search"
                 id="heroSearchInput"
@@ -93,16 +119,35 @@ export function Explorer({ posts }: ExplorerProps) {
                 Search
               </button>
             </form>
+            <dl className="hero-metrics fade-up" style={{ animationDelay: "0.4s" }}>
+              <div>
+                <dt>DAILY RESET</dt>
+                <dd>
+                  <CountUp target={15} suffix=" min" />
+                </dd>
+              </div>
+              <div>
+                <dt>TYPICAL COST</dt>
+                <dd>
+                  Under <CountUp target={25} prefix="$" />
+                </dd>
+              </div>
+              <div>
+                <dt>ROOM GUIDES</dt>
+                <dd>
+                  <CountUp target={posts.length} suffix="+" />
+                </dd>
+              </div>
+            </dl>
           </div>
-          <div>
-            <div className="hero-img">
-              <img
-                src="/hero.jpg"
-                alt="Bright, calm living room with tidy built-in shelves, woven baskets and folded textiles"
-              />
-            </div>
-            <p className="hero-cap">The goal: shelves you can keep tidy in 10 minutes a day.</p>
-          </div>
+          <HeroSlideshow slides={slides} />
+        </div>
+      </div>
+
+      <div className="marquee" aria-hidden="true">
+        <div className="marquee-track">
+          <span>{posts.map((p) => p.title.toUpperCase()).join("  ·  ")}  ·  </span>
+          <span>{posts.map((p) => p.title.toUpperCase()).join("  ·  ")}  ·  </span>
         </div>
       </div>
 
@@ -175,7 +220,14 @@ export function Explorer({ posts }: ExplorerProps) {
                   style={{ "--i": i } as React.CSSProperties}
                 >
                   <Link className="ph" href={`/post/${p.slug}`} aria-label={p.title}>
-                    {p.img ? <img src={p.img} alt={p.alt} loading="lazy" /> : null}
+                    {p.img ? (
+                      <Image
+                        src={p.img}
+                        alt={p.alt || p.title}
+                        fill
+                        sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 290px"
+                      />
+                    ) : null}
                   </Link>
                   <div className="body">
                     <span className="cat">{p.cat}</span>
@@ -243,6 +295,30 @@ export function Explorer({ posts }: ExplorerProps) {
               </button>
             </nav>
           ) : null}
+
+          <div className="band">
+            <div className="band-head">
+              <p className="hero-kicker">HOME RESET SYSTEM</p>
+              <h2>Three rules for a calm small home</h2>
+            </div>
+            <div className="steps3">
+              <div className="step3">
+                <span className="n">01</span>
+                <b>Measure once, buy less</b>
+                <p>Every guide includes exact shelf, drawer, and under-bed dimensions before you order a single bin.</p>
+              </div>
+              <div className="step3">
+                <span className="n">02</span>
+                <b>Zero-drill renter hardware</b>
+                <p>Tension rods, command hooks, and freestanding risers keep your security deposit intact.</p>
+              </div>
+              <div className="step3">
+                <span className="n">03</span>
+                <b>The 15-minute nightly reset</b>
+                <p>Clear counters and high-traffic drop zones in 15 minutes so clutter never compounds.</p>
+              </div>
+            </div>
+          </div>
 
           <div className="ad-slot" aria-hidden="true">
             Advertisement

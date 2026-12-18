@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import fallbackData from "@/data/fallback.json";
 
@@ -142,7 +143,7 @@ export function getFallbackPosts(): Post[] {
   return (fallbackData as PostRow[]).map(mapRow);
 }
 
-export async function getPosts(): Promise<Post[]> {
+export const getPosts = cache(async (): Promise<Post[]> => {
   try {
     const sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
       auth: { persistSession: false },
@@ -160,9 +161,9 @@ export async function getPosts(): Promise<Post[]> {
   } catch {
     return getFallbackPosts();
   }
-}
+});
 
-export async function getPostBySlug(slug: string): Promise<Post | null> {
+export const getPostBySlug = cache(async (slug: string): Promise<Post | null> => {
   try {
     const sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
       auth: { persistSession: false },
@@ -182,4 +183,4 @@ export async function getPostBySlug(slug: string): Promise<Post | null> {
 
   const fb = getFallbackPosts().find((p) => p.slug === slug);
   return fb || null;
-}
+});

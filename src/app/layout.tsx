@@ -1,6 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
-import { Lora, Public_Sans } from "next/font/google";
+import { Cormorant_Garamond, Manrope, IBM_Plex_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { Header } from "@/components/Header";
@@ -8,7 +8,7 @@ import { Footer } from "@/components/Footer";
 import { ScrollHelpers } from "@/components/ScrollHelpers";
 import { getPosts, SITE_URL } from "@/lib/supabase";
 
-const lora = Lora({
+const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
   weight: ["500", "600", "700"],
   style: ["normal", "italic"],
@@ -16,10 +16,16 @@ const lora = Lora({
   display: "swap",
 });
 
-const publicSans = Public_Sans({
+const manrope = Manrope({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
   variable: "--font-public-sans",
+  display: "swap",
+});
+
+const ibmPlexMono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-mono",
   display: "swap",
 });
 
@@ -76,7 +82,7 @@ export default async function RootLayout({
   const posts = await getPosts();
 
   return (
-    <html lang="en" className={`${lora.variable} ${publicSans.variable}`}>
+    <html lang="en" className={`${cormorant.variable} ${manrope.variable} ${ibmPlexMono.variable}`}>
       <head>
         <link rel="preconnect" href="https://uienjtdtsyeppurzwqwt.supabase.co" />
       </head>

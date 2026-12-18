@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { Lora, Public_Sans } from "next/font/google";
 import Script from "next/script";
@@ -102,6 +103,7 @@ export default async function RootLayout({
         <main>{children}</main>
         <Footer />
         <ScrollHelpers />
+              <Analytics />
       </body>
     </html>
   );

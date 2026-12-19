@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { getSupabaseClient } from "@/lib/supabase";
 
 export default function ContactPage() {
   const [name, setName] = useState("");
@@ -9,9 +10,10 @@ export default function ContactPage() {
   const [errName, setErrName] = useState("");
   const [errEmail, setErrEmail] = useState("");
   const [errMsg, setErrMsg] = useState("");
+  const [sending, setSending] = useState(false);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
 
-  function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     const n = name.trim();
     const em = email.trim();
@@ -41,12 +43,30 @@ export default function ContactPage() {
 
     if (!ok) return;
 
-    const body = encodeURIComponent(`${m}\n\n— ${n} (${em})`);
-    window.location.href = `mailto:jhonskaul527@gmail.com?subject=${encodeURIComponent(
-      `Tidy Nest message from ${n}`
-    )}&body=${body}`;
-    setToastMsg("Opening your email app with the message ready to send.");
-    setTimeout(() => setToastMsg(null), 3200);
+    setSending(true);
+    try {
+      const sb = getSupabaseClient();
+      const { error } = await sb.from("contact_messages").insert({
+        site: "tidy-nest",
+        name: n.slice(0, 100),
+        email: em.slice(0, 200),
+        message: m.slice(0, 4000),
+        status: "new",
+      });
+      if (error) {
+        setToastMsg("Could not send right now. Please try again.");
+        return;
+      }
+      setName("");
+      setEmail("");
+      setMsg("");
+      setToastMsg("Message sent! Thanks for reaching out.");
+    } catch {
+      setToastMsg("Network error. Please try again.");
+    } finally {
+      setSending(false);
+      setTimeout(() => setToastMsg(null), 3500);
+    }
   }
 
   return (
@@ -97,8 +117,8 @@ export default function ContactPage() {
             <span className="err">{errMsg}</span>
           </label>
           <div>
-            <button className="btn" type="submit">
-              Open in my email app
+            <button className="btn" type="submit" disabled={sending}>
+              {sending ? "Sending…" : "Send message"}
             </button>
           </div>
         </form>

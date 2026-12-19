@@ -7,6 +7,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ScrollHelpers } from "@/components/ScrollHelpers";
 import { getPosts, SITE_URL } from "@/lib/supabase";
+import { LEGACY_HASH_BOOTSTRAP_SCRIPT } from "@/lib/legacy-hash";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -84,6 +85,10 @@ export default async function RootLayout({
   return (
     <html lang="en" className={`${cormorant.variable} ${manrope.variable} ${ibmPlexMono.variable}`}>
       <head>
+        <script
+          id="legacy-hash-bootstrap"
+          dangerouslySetInnerHTML={{ __html: LEGACY_HASH_BOOTSTRAP_SCRIPT }}
+        />
         <link rel="preconnect" href="https://uienjtdtsyeppurzwqwt.supabase.co" />
       </head>
       <body>

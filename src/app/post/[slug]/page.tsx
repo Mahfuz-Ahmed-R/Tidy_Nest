@@ -2,6 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleActions } from "@/components/ArticleActions";
+import CommentsAndRatings from "@/components/CommentsAndRatings";
+import ReadingTools from "@/components/ReadingTools";
+import AuthorBox from "@/components/AuthorBox";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import AdSlot from "@/components/AdSlot";
+import InteractiveChecklist from "@/components/InteractiveChecklist";
 import { articleJsonLd } from "@/lib/ld";
 import { getPostBySlug, getPosts, SITE_URL } from "@/lib/supabase";
 
@@ -70,10 +76,20 @@ export default async function PostPage({ params }: PostPageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd(post)) }}
       />
       <div className="wrap">
+        <Breadcrumbs
+          siteUrl={SITE_URL}
+          homeLabel="Ideas"
+          category={post.cat}
+          title={post.title}
+          currentUrl={`${SITE_URL}/post/${post.slug}/`}
+        />
+        <ReadingTools
+          site="tidy-nest"
+          slug={post.slug}
+          title={post.title}
+          containerSelector="article.article"
+        />
         <article className="article">
-          <p className="crumbs">
-            <Link href="/">Ideas</Link> · {post.cat}
-          </p>
           <h1>{post.title}</h1>
           <p className="standfirst">{post.short}</p>
           <div className="meta">
@@ -137,11 +153,10 @@ export default async function PostPage({ params }: PostPageProps) {
             </div>
             <div className="panel">
               <h3>Free printable checklist</h3>
-              <ul className="checklist">
-                {post.checklist.map((c, i) => (
-                  <li key={i}>{c}</li>
-                ))}
-              </ul>
+              <InteractiveChecklist
+                items={post.checklist}
+                storageKey={`tidy_nest_check_${post.slug}`}
+              />
             </div>
           </div>
 
@@ -151,6 +166,15 @@ export default async function PostPage({ params }: PostPageProps) {
 
           <ArticleActions post={post} />
         </article>
+
+        <AuthorBox
+          siteName="Tidy Nest"
+          nicheLine="Practical, renter-friendly home organization ideas, real measurements, and simple daily reset routines."
+        />
+
+        <AdSlot />
+
+        <CommentsAndRatings site="tidy-nest" slug={post.slug} itemLabel="guide" />
 
         {related.length > 0 ? (
           <section className="related-sec" aria-labelledby="relatedH">

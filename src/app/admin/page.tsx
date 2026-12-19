@@ -1,5 +1,7 @@
 "use client";
 
+import ModerationPanel from "@/components/ModerationPanel";
+
 import { useEffect, useState } from "react";
 import {
   BUCKET,
@@ -507,6 +509,7 @@ export default function AdminPage() {
               </div>
             </div>
           )}
+          <ModerationPanel site="tidy-nest" />
         </div>
       </div>
 

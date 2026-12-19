@@ -1,5 +1,7 @@
 "use client";
 
+import { resolveLegacyHash } from "@/lib/legacy-hash";
+
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
@@ -21,16 +23,12 @@ export function Header({ posts }: HeaderProps) {
   // Legacy hash redirects (#about, #privacy, #contact, #admin, #post-<slug>)
   useEffect(() => {
     function handleHash() {
-      const h = (window.location.hash || "").replace(/^#/, "");
-      if (!h) return;
-      if (h === "about") router.replace("/about");
-      else if (h === "privacy") router.replace("/privacy");
-      else if (h === "contact") router.replace("/contact");
-      else if (h === "admin") router.replace("/admin");
-      else if (h.startsWith("post-")) {
-        const slug = h.slice(5);
-        if (slug) router.replace(`/post/${slug}`);
-      }
+      const target = resolveLegacyHash(
+        window.location.hash,
+        window.location.search,
+        window.location.pathname
+      );
+      if (target) router.replace(target);
     }
     handleHash();
     window.addEventListener("hashchange", handleHash);

@@ -30,6 +30,6 @@ export function websiteJsonLd() {
     name: "Tidy Nest",
     url: `${SITE_URL}/`,
     description:
-      "Tidy Nest — small-space and renter-friendly home organization ideas, declutter checklists and reset routines. One room, one budget, clear steps and exact sizes.",
+      "Tidy Nest — small-space and renter-friendly home organization ideas, declutter checklists and reset routines. One room, one budget, clear steps and measured sizes.",
   };
 }

@@ -8,7 +8,7 @@ export function Footer() {
           <div className="col">
             <h4>Tidy Nest</h4>
             <p>
-              Small-space and renter-friendly home organization: clear steps, exact sizes, honest
+              Small-space and renter-friendly home organization: clear steps, measured sizes, honest
               prices, and a free checklist in every post.
             </p>
           </div>
@@ -33,7 +33,7 @@ export function Footer() {
         <div className="fineprint">
           <span>© 2026 Tidy Nest. Made for small homes and renters.</span>
           <span>
-            Photos show real organized rooms for inspiration; product links point to the closest
+            Photos are for inspiration; product links point to the closest
             matching item.
           </span>
         </div>

@@ -91,7 +91,7 @@ export function Explorer({ posts }: ExplorerProps) {
             </h1>
             <p className="lede fade-up" style={{ animationDelay: "0.2s" }}>
               Tidy Nest is home organization for real life: small flats, rented rooms, and tight
-              budgets. Every guide comes with exact dimensions and a printable checklist — powered
+              budgets. Every guide comes with measured dimensions and a printable checklist — powered
               by <strong>The 15-Minute Renter Reset</strong>, without drilling or damage.
             </p>
             <ul className="hero-points fade-up" style={{ animationDelay: "0.28s" }}>
@@ -305,7 +305,7 @@ export function Explorer({ posts }: ExplorerProps) {
               <div className="step3">
                 <span className="n">01</span>
                 <b>Measure once, buy less</b>
-                <p>Every guide includes exact shelf, drawer, and under-bed dimensions before you order a single bin.</p>
+                <p>Every guide includes measured shelf, drawer, and under-bed dimensions before you order a single bin.</p>
               </div>
               <div className="step3">
                 <span className="n">02</span>

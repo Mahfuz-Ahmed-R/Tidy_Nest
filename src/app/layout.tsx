@@ -31,7 +31,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 
 const DEFAULT_TITLE = "Tidy Nest — Small-Space & Renter-Friendly Home Organization";
 const DEFAULT_DESC =
-  "Tidy Nest — small-space and renter-friendly home organization ideas, declutter checklists and reset routines. One room, one budget, clear steps and exact sizes.";
+  "Tidy Nest — small-space and renter-friendly home organization ideas, declutter checklists and reset routines. One room, one budget, clear steps and measured sizes.";
 const DEFAULT_OG_IMAGE =
   "https://uienjtdtsyeppurzwqwt.supabase.co/storage/v1/object/public/tidy-nest-images/drawer.webp";
 

@@ -1,6 +1,6 @@
 # Tidy Nest
 
-Small-space and renter-friendly home organisation ideas, declutter checklists and reset routines. One room, one budget, clear steps and exact sizes.
+Small-space and renter-friendly home organisation ideas, declutter checklists and reset routines. One room, one budget, clear steps and measured sizes.
 
 **Live site:** https://tidynest-kappa.vercel.app
 

@@ -24,11 +24,11 @@ export default function AboutPage() {
             <strong>One room, one problem, one budget.</strong> No whole-house makeovers.
           </li>
           <li>
-            <strong>Exact sizes.</strong> If we suggest a bin or a divider, we tell you the size to
+            <strong>Measured sizes.</strong> If we suggest a bin or a divider, we tell you the size to
             buy and the space it fits.
           </li>
           <li>
-            <strong>Honest prices.</strong> Most ideas cost under $25, and we say the price before
+            <strong>Prices up front.</strong> Most ideas cost under $25, and we say the price before
             you start.
           </li>
           <li>
@@ -62,9 +62,7 @@ export default function AboutPage() {
         <h2>Who writes Tidy Nest</h2>
         <p>
           <strong>Mahfuz Ahmed</strong> — Home organization writer and renter-friendly storage
-          researcher. Living in small apartments taught Mahfuz how to measure every shelf, test
-          low-cost no-drill hardware, and turn 15-minute daily resets into habits that actually
-          stick.
+          researcher. Mahfuz focuses on measured, low-cost, no-drill systems for small rented homes.
         </p>
 
         <h2>How we make money</h2>

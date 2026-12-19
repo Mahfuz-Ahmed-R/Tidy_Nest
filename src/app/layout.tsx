@@ -84,6 +84,15 @@ export default async function RootLayout({
   return (
     <html lang="en" className={`${cormorant.variable} ${manrope.variable} ${ibmPlexMono.variable}`}>
       <head>
+        {/* Priority 2 staging: legacy #post-<slug> routing before paint/analytics.
+            Homepage only. Appends window.location.search raw (byte-for-byte);
+            unknown slugs resolve to the post route's 404. Other hashes untouched. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){try{if(window.location.pathname!=='/')return;var m=/^#post-([A-Za-z0-9._~-]+)$/.exec(window.location.hash||'');if(!m)return;window.location.replace('/post/'+m[1]+window.location.search);}catch(e){}})();",
+          }}
+        />
         <link rel="preconnect" href="https://uienjtdtsyeppurzwqwt.supabase.co" />
       </head>
       <body>

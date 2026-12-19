@@ -21,15 +21,19 @@ export function Header({ posts }: HeaderProps) {
   // Legacy hash redirects (#about, #privacy, #contact, #admin, #post-<slug>)
   useEffect(() => {
     function handleHash() {
+      // Legacy hashes are homepage-only; article-page anchors stay untouched.
+      if (window.location.pathname !== "/") return;
       const h = (window.location.hash || "").replace(/^#/, "");
       if (!h) return;
-      if (h === "about") router.replace("/about");
-      else if (h === "privacy") router.replace("/privacy");
-      else if (h === "contact") router.replace("/contact");
-      else if (h === "admin") router.replace("/admin");
-      else if (h.startsWith("post-")) {
-        const slug = h.slice(5);
-        if (slug) router.replace(`/post/${slug}`);
+      // Preserve the incoming query string exactly as received (raw search,
+      // never rebuilt) so Pinterest UTMs survive legacy routing.
+      const search = window.location.search;
+      if (h === "about") router.replace(`/about${search}`);
+      else if (h === "privacy") router.replace(`/privacy${search}`);
+      else if (h === "contact") router.replace(`/contact${search}`);
+      else if (h === "admin") router.replace(`/admin${search}`);
+      else if (/^post-[A-Za-z0-9._~-]+$/.test(h)) {
+        router.replace(`/post/${h.slice(5)}${search}`);
       }
     }
     handleHash();

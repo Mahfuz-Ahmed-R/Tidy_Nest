@@ -11,11 +11,11 @@
       "ideas": [
         {
           "h": "Put the bed on storage duty",
-          "p": "The space under a double bed is about <strong>20 sq ft of free storage</strong>. Use low boxes (under 6 in / 15 cm tall) for out-of-season clothes and spare bedding, and label the end of each box so you never pull out the wrong one."
+          "p": "A double bed covers roughly 28 sq ft (US full/double 54×75 in; UK double about 27.6 sq ft); the usable under-bed storage area is smaller — measure your frame's clear width, length and height. Use boxes shorter than your measured gap (for example under 6 in / 15 cm tall if that is your clearance) for out-of-season clothes and spare bedding. For scale, two named examples are taller than that: IKEA SKUBB storage case 90×53×19 cm and IKEA STUK storage case 71×51×18 cm — check the height of the exact product you buy against your gap, and label the end of each box so you never pull out the wrong one."
         },
         {
           "h": "Swap the wardrobe for a rail + shelves",
-          "p": "A clothing rail takes 16 in (40 cm) of depth; a wardrobe takes 24 in (60 cm). Put two shelves above the rail for boxes and baskets and you get the same storage with a walkway left over."
+          "p": "A slim rail can be about 16 in (40 cm) deep; many wardrobes and reach-in closets are about 24 in (60 cm) deep — measure the product. Put two shelves above the rail for boxes and baskets and you get the same storage with a walkway left over."
         },
         {
           "h": "Hang a rail on the wall for bags and hats",
@@ -82,8 +82,8 @@
       "storage"
     ],
     "meta": {
-      "cost": "Under $25 per idea",
-      "mins": "45 min"
+      "cost": "Budget target: under $25 per idea (check local prices)",
+      "mins": "Est. 45 min"
     },
     "featured_order": 1,
     "created_at": "2026-12-02T23:33:26.597935+00:00",
@@ -95,7 +95,7 @@
     "title": "The 10-Minute Daily Reset: A Room-by-Room Checklist That Keeps Your Home Tidy",
     "category": "Routines & Resets",
     "excerpt": "Ten minutes, five small jobs, same order every day. The reset that stops mess building up — so weekends are not for cleaning.",
-    "intro": "Homes do not get messy in one big moment. They get messy 10 small moments at a time. This reset reverses that: five tiny jobs, in the same order, every evening. Set a timer — when it becomes a habit, most people finish in 8 minutes.",
+    "intro": "Homes do not get messy in one big moment. They get messy 10 small moments at a time. This reset reverses that: five tiny jobs, in the same order, every evening. Set a timer for five 2-minute blocks. Your home may need longer — use the timer as a cap, not a promise, and you may get faster with practice.",
     "body": {
       "tip": "Same time every day beats 'when I feel like it'. Right after dinner works for most homes — the timer makes it a game, not a chore.",
       "ideas": [
@@ -166,10 +166,10 @@
   {
     "id": "5fd1a739-119d-45b1-ab1f-b4ac8618c139",
     "slug": "pantry-organization-budget",
-    "title": "Pantry Organization on a Budget: 15 Ideas Under $25 (With Measurements)",
+    "title": "Pantry Organization on a Budget: 15 Ideas With a $25 Starter Basket (With Measurements)",
     "category": "Kitchen & Pantry",
-    "excerpt": "Zones, clear jars in two sizes only, and labels — a pantry system that stays tidy, built for under $25 total.",
-    "intro": "A pantry stays messy when every item needs its own special container. The cheap fix is the opposite: fewer container types, clear zones, and labels. This whole system costs under $25 and takes about an hour.",
+    "excerpt": "Zones, clear jars in two sizes only, and labels — a pantry system that stays tidy, starting with a $25 starter basket if you reuse jars you own.",
+    "intro": "A pantry stays messy when every item needs its own special container. The cheap fix is the opposite: fewer container types, clear zones, and labels. A starter set can cost under $25 if you reuse jars you own; a full set of new containers will usually cost more. Check current local prices — the example basket needs a dated retailer check before it can be quoted as a total. It takes about an hour.",
     "body": {
       "tip": "Shop your home first. Mugs, jam jars and takeaway tubs you already own can hold spices and small items — the $25 goes further on the big jars.",
       "ideas": [
@@ -187,7 +187,7 @@
         },
         {
           "h": "Use one turntable for bottles and sauces",
-          "p": "A 10–12 in (25–30 cm) lazy Susan ends the 'lost bottle at the back' problem. One spin shows everything."
+          "p": "A 10–12 in (25–30 cm) lazy Susan, if your shelf depth lets it turn without hitting the door, ends the 'lost bottle at the back' problem. One spin shows everything."
         },
         {
           "h": "Label with the name and the date",
@@ -242,8 +242,8 @@
       "food storage"
     ],
     "meta": {
-      "cost": "Under $25 total",
-      "mins": "60 min"
+      "cost": "Starter basket target: $25 with reused jars",
+      "mins": "Est. 60 min"
     },
     "featured_order": 3,
     "created_at": "2026-12-02T23:38:58.120906+00:00",
@@ -254,14 +254,14 @@
     "slug": "small-closet-organization",
     "title": "Small Closet Organization: 19 Ideas for Renters With No Extra Space",
     "category": "Bedroom & Closet",
-    "excerpt": "A second rod, slim hangers and shelf dividers can double a small closet — no drilling, no renovation, deposit safe.",
+    "excerpt": "A second rod, slim hangers and shelf dividers can double short-garment hanging space in a small closet — no drilling and no renovation. Whether it leaves damage depends on the exact product, surface, paint condition, loading and removal instructions — follow the maker's instructions and test removal first. It cannot promise a protected deposit.",
     "intro": "Most small closets waste half their space: one high rod, long empty air under short clothes, and a pile on the floor. These ideas — starting with the famous second rod — fix the layout before you buy a single box.",
     "body": {
       "tip": "If you have not worn it in a year, it is not storage — it is a donation waiting. Be honest at the sort stage and the closet organizes itself.",
       "ideas": [
         {
           "h": "Add a second rod under the first",
-          "p": "Shirts and tops are short. Hang a tension rod or hanging rod about 40 in (100 cm) below the shelf and you double your hanging space for trousers and folded-over pants. This one change does most of the work."
+          "p": "Shirts and tops are short. If your upper rod or shelf is about 80 in high, a second rod about 40 in (100 cm) from the floor can double short-garment hanging space. Measure garment drop first — long dresses and coats will not fit the lower section."
         },
         {
           "h": "Switch to slim hangers",
@@ -328,8 +328,8 @@
       "small space"
     ],
     "meta": {
-      "cost": "Under $40",
-      "mins": "90 min"
+      "cost": "Budget target: under $40 for core rod + dividers (check local prices)",
+      "mins": "Est. 90 min"
     },
     "featured_order": 4,
     "created_at": "2026-12-02T23:38:58.120906+00:00",
@@ -341,7 +341,7 @@
     "title": "How to Declutter Your Home Fast: The 30-Day Room-by-Room Challenge",
     "category": "Declutter",
     "excerpt": "One small win a day for 30 days. No weekend marathons, no guilt — just a calm plan and a free checklist to tick off.",
-    "intro": "Big declutter weekends fail because day two hurts. This challenge is built the other way: one small, finishable job a day. Each job takes about 15 minutes, and every tick on the checklist makes the next day easier.",
+    "intro": "Big declutter weekends fail because day two hurts. This challenge is built the other way: one small, finishable job a day. Aim for about 15 minutes a day, and split larger jobs across two days; every tick on the checklist makes the next day easier.",
     "body": {
       "tip": "Missed a day? Do not do two jobs tomorrow. Just tick the next box. The challenge works because it never becomes a punishment.",
       "ideas": [
@@ -406,7 +406,7 @@
     ],
     "meta": {
       "cost": "Free",
-      "mins": "15 min a day"
+      "mins": "Est. 15 min a day"
     },
     "featured_order": 5,
     "created_at": "2026-12-02T23:40:27.765234+00:00",
@@ -424,7 +424,7 @@
       "ideas": [
         {
           "h": "Measure the height first",
-          "p": "Slide a book under the bed frame and measure the gap. Most frames give 5–7 in (13–18 cm). Buy boxes at least 1 in shorter than the gap, or they will scrape and stick."
+          "p": "Slide a book under the bed frame and measure the clear height, then check the exact box height against your gap and leave sliding clearance, or boxes will scrape and stick. For scale, IKEA SKUBB storage case 90×53×19 cm is 19 cm (7½ in) tall and IKEA STUK storage case 71×51×18 cm is 18 cm tall, so either needs a clear gap taller than its height."
         },
         {
           "h": "Wheels or handles — never neither",
@@ -487,8 +487,8 @@
       "small space"
     ],
     "meta": {
-      "cost": "Under $30",
-      "mins": "30 min"
+      "cost": "Starter set target: under $30 (check size + local price)",
+      "mins": "Est. 30 min"
     },
     "featured_order": 6,
     "created_at": "2026-12-02T23:40:27.765234+00:00",
@@ -499,8 +499,8 @@
     "slug": "kitchen-drawer-organization",
     "title": "Kitchen Drawer Organization: Dividers Sized for Standard Drawers",
     "category": "Kitchen & Pantry",
-    "excerpt": "Measure once, divide by how you cook, and give every tool one slot. Sizes for standard 18, 24 and 30 inch drawers included.",
-    "intro": "'Junk drawer energy' spreads from one bad drawer. The fix is not a prettier tray — it is dividers sized to your drawer and zones based on how you actually cook. Measure first: most kitchen drawers are 18, 24 or 30 in wide and about 20 in deep inside.",
+    "excerpt": "Measure once, divide by how you cook, and give every tool one slot. Sizes for common 18, 24 and 30 inch cabinet widths included — measure your drawer interior before buying.",
+    "intro": "'Junk drawer energy' spreads from one bad drawer. The fix is not a prettier tray — it is dividers sized to your drawer and zones based on how you actually cook. Measure first: 18, 24 and 30 in are common US cabinet widths, not drawer-interior widths — the interior is narrower, and interior depth is less than the cabinet depth. Measure inside your drawer (width, depth, height) before buying dividers; about 20 in deep inside is an example, not a standard.",
     "body": {
       "tip": "Organize by the cook, not by the catalogue. If you reach for the spatula every day, it lives at the front — even if a magazine puts it somewhere prettier.",
       "ideas": [
@@ -569,8 +569,8 @@
       "measurements"
     ],
     "meta": {
-      "cost": "Under $20",
-      "mins": "40 min"
+      "cost": "Basic organisers under $20 in the US (expandable sets cost more)",
+      "mins": "Est. 40 min"
     },
     "featured_order": 7,
     "created_at": "2026-12-02T23:40:27.765234+00:00",
@@ -581,14 +581,14 @@
     "slug": "rental-friendly-organization",
     "title": "Rental-Friendly Organization: 17 No-Drill Ideas for Apartments",
     "category": "Renters",
-    "excerpt": "Over-door, tension, adhesive and rolling storage that adds a whole room of space — and leaves with you, deposit intact.",
+    "excerpt": "Over-door, tension, adhesive and rolling storage that uses dead space — and leaves with you when you move.",
     "intro": "Renters get the worst storage and the strictest rules. These 17 ideas use the four renter-safe tools — over-door hooks, tension, adhesive strips, and wheels — to add storage everywhere, without one hole in a wall.",
     "body": {
-      "tip": "Keep the packaging and spare adhesive strips in one labelled box. On moving day, removal takes minutes and your deposit stays yours.",
+      "tip": "Keep the packaging and spare adhesive strips in one labelled box. Whether an adhesive product removes without damage depends on the exact product, surface, paint condition, loading and removal instructions — follow the manufacturer's instructions and test in a hidden spot first. Weak paint, wallpaper and damp walls can still be damaged, and no method can promise a protected deposit.",
       "ideas": [
         {
           "h": "Over-door everything",
-          "p": "Clear-pocket organizers for shoes and toiletries, hook racks for coats and bags, and a hanging shelf unit for the bedroom door. A standard door gives you about 14 sq ft of storage you are not using."
+          "p": "Clear-pocket organizers for shoes and toiletries, hook racks for coats and bags, and a hanging shelf unit for the bedroom door. An over-door organizer turns the back of a door into storage for shoes, toiletries and bags — measure your door and check it still closes."
         },
         {
           "h": "Tension rods in secret places",
@@ -596,11 +596,11 @@
         },
         {
           "h": "Adhesive shelves and hooks — used right",
-          "p": "Clean the spot with alcohol, press for 30 seconds, and wait 24 hours before loading. Good strips hold 3–5 lb (1.5–2 kg) per pair; respect the limit and they come off clean."
+          "p": "Follow the specific product's cleaning, pressing and waiting-time instructions, and do not load shelves before the stated wait is over. Weight limits are product-specific — check the pack, stay under the limit, and remove by slow stretch-release as instructed."
         },
         {
           "h": "Rolling carts as moving shelves",
-          "p": "A slim 3-tier cart (about 9 in / 23 cm wide) fits the gap beside the fridge, the washing machine, or the sink — dead space turned into a pantry or cleaning cupboard."
+          "p": "A slim 3-tier cart sized to your gap can fit beside the fridge — measure the gap first; popular carts such as IKEA RÅSKOG are about 13¾ in wide, wider than slim-gap models, the washing machine, or the sink — dead space turned into a pantry or cleaning cupboard."
         },
         {
           "h": "Furniture that stores",
@@ -634,7 +634,7 @@
         "Measure doors, gaps and cupboards",
         "Hang over-door storage first — biggest win",
         "Fit tension rods in cupboards",
-        "Clean, stick, and wait 24h for adhesive shelves",
+        "Clean, stick, and wait the maker's stated time before loading adhesive shelves",
         "Roll a cart into the widest gap",
         "Photograph walls now — proof for moving day"
       ]
@@ -651,8 +651,8 @@
       "removable"
     ],
     "meta": {
-      "cost": "Under $35",
-      "mins": "60 min"
+      "cost": "Budget target: under $35 for hooks, strips + tension rod (cart extra)",
+      "mins": "Est. 60 min"
     },
     "featured_order": 8,
     "created_at": "2026-12-02T23:41:49.171809+00:00",
@@ -670,7 +670,7 @@
       "ideas": [
         {
           "h": "Use the wall above the toilet",
-          "p": "Two floating shelves or a ladder shelf hold rolled towels and baskets. It is the biggest empty wall in most small bathrooms — about 24 × 30 in of free storage."
+          "p": "Two floating shelves or a ladder shelf hold rolled towels and baskets. It is often the biggest empty wall in a small bathroom — measure the width and height above your toilet before choosing shelves (many are about 24 in / 60 cm wide)."
         },
         {
           "h": "One basket per category",
@@ -737,8 +737,8 @@
       "hide clutter"
     ],
     "meta": {
-      "cost": "Under $30",
-      "mins": "45 min"
+      "cost": "Budget target: under $30 (check local shelf + basket prices)",
+      "mins": "Est. 45 min"
     },
     "featured_order": 9,
     "created_at": "2026-12-02T23:41:49.171809+00:00",
@@ -750,7 +750,7 @@
     "title": "The Sunday Reset Routine: A Printable Checklist for a Calm Week",
     "category": "Routines & Resets",
     "excerpt": "One quiet hour on Sunday: laundry, surfaces, fridge, bags and plans. The routine that makes Monday feel easy.",
-    "intro": "The Sunday Reset is the weekly version of the 10-minute daily reset: one calm hour that puts the whole home back to 'ready'. Do it in this order — the order is what makes it fast — and tick the checklist as you go.",
+    "intro": "The Sunday Reset is the weekly version of the 10-minute daily reset: a 60-minute Sunday plan, excluding full laundry cycles, that puts the whole home back to 'ready' — adjust the blocks to your home size. Do it in this order — the order is what makes it fast — and tick the checklist as you go.",
     "body": {
       "tip": "Protect the hour. Same time each Sunday, phone in another room. The reset is not extra cleaning — it is buying back your weekday evenings.",
       "ideas": [
@@ -816,7 +816,7 @@
     ],
     "meta": {
       "cost": "Free",
-      "mins": "60 min"
+      "mins": "Est. 60 min"
     },
     "featured_order": 10,
     "created_at": "2026-12-02T23:41:49.171809+00:00",
@@ -828,13 +828,13 @@
     "title": "The 15-Minute Sunday Reset for Small Apartments [Checklist]",
     "category": "Routines & Resets",
     "excerpt": "A 15-minute weekly reset for small apartments: laundry, surfaces, kitchen, bathroom and Monday prep — the Sunday half of The 15-Minute Renter Reset, with a free printable checklist.",
-    "intro": "The Sunday Reset in our first post takes a full hour — and for a lot of renters, that hour never happens. The 15-Minute Sunday Reset is the shorter, sharper version: the same order, the same rooms, but only the jobs that stop a small flat sliding back into mess during the week. It is the weekly half of The 15-Minute Renter Reset, Tidy Nest's signature system for renters — fifteen minutes every night, fifteen minutes every Sunday, no drilling, no damage to the flat, and nothing to buy that costs more than $25. Set a timer, work in order, and stop when it rings. Fifteen minutes will not deep-clean a flat. It will do something better: it makes Monday morning feel like the weekend never ended, and it keeps the mess small enough that the nightly reset can handle it.",
+    "intro": "The Sunday Reset in our first post takes a full hour — and for a lot of renters, that hour never happens. The 15-Minute Sunday Reset is the shorter, sharper version: the same order, the same rooms, but only the jobs that stop a small flat sliding back into mess during the week. It is the weekly half of The 15-Minute Renter Reset, Tidy Nest's signature system for renters — fifteen minutes every night, fifteen minutes every Sunday, no drilling, and nothing expensive to buy — each tool is a low-cost item, so check current local prices, and most of it you already own. Set a timer, work in order, and stop when it rings. Fifteen minutes will not deep-clean a flat. It will do something better: it makes Monday morning feel like the weekend never ended, and it keeps the mess small enough that the nightly reset can handle it.",
     "body": {
       "tip": "Protect the fifteen minutes. Same time each Sunday, phone in another room, timer on the counter where you can see it. The reset is not extra cleaning — it is the habit that buys back your weekday evenings.",
       "ideas": [
         {
           "h": "First, what The 15-Minute Renter Reset actually is",
-          "p": "Most reset routines fail because they are really cleaning schedules in disguise — two hours, a mop bucket, and a list that needs a free afternoon. The 15-Minute Renter Reset is built the other way around. It has two parts and only two parts: a nightly closing shift of fifteen minutes, and a Sunday reset of fifteen minutes. Both follow the same rule — do the jobs in order, stop when the timer rings, and never let one day's mess become three days' mess. It is made for renters on purpose: nothing needs a drill, a screw, or a hole in the wall, nothing risks your deposit, and every tool on the list costs under $25 — most of them you already own. The Sunday half is the one on this page. It is the weekly safety net: the jobs that are too big for a nightly reset but too small to deserve a whole weekend — laundry, the fridge, fresh towels, and Monday prep."
+          "p": "Most reset routines fail because they are really cleaning schedules in disguise — two hours, a mop bucket, and a list that needs a free afternoon. The 15-Minute Renter Reset is built the other way around. It has two parts and only two parts: a nightly closing shift of fifteen minutes, and a Sunday reset of fifteen minutes. Both follow the same rule — do the jobs in order, stop when the timer rings, and never let one day's mess become three days' mess. It is made for renters on purpose: nothing needs a drill, a screw, or a hole in the wall. Whether adhesive items damage a surface depends on the exact product, surface, paint condition, loading and removal instructions — follow the maker's instructions and test in a hidden spot first, because no method can promise a protected deposit. Every tool on the list is a low-cost item; check current local prices, and most of them you already own. The Sunday half is the one on this page. It is the weekly safety net: the jobs that are too big for a nightly reset but too small to deserve a whole weekend — laundry, the fridge, fresh towels, and Monday prep."
         },
         {
           "h": "Minutes 0–3: laundry on, bedding changed",
@@ -846,7 +846,7 @@
         },
         {
           "h": "Minutes 6–9: kitchen — empty sink, wiped counters, fridge glance",
-          "p": "The kitchen decides how the whole flat feels in the morning. Empty the sink first — dishes into the dishwasher or washed and on the rack, nothing left soaking. Wipe the counters and the stovetop with one cloth and a spray you already own; a clear counter is the single fastest way to make a kitchen look clean. Then open the fridge for sixty seconds: anything past its date goes out, leftovers get moved to the front, and anything you need for the week goes on the shopping list on the fridge door. This is not a deep clean — you are not pulling shelves out or scrubbing. You are making sure Monday's cooking starts from a clean surface and a fridge you can see into. Renters' kitchens are usually small, which is an advantage here: two counters, one sink, one fridge — three minutes is genuinely enough."
+          "p": "The kitchen decides how the whole flat feels in the morning. Empty the sink first — dishes into the dishwasher or washed and on the rack, nothing left soaking. Wipe the counters and the stovetop with one cloth and a spray you already own; a clear counter is the single fastest way to make a kitchen look clean. Then open the fridge for sixty seconds: anything past its date goes out, leftovers get moved to the front, and anything you need for the week goes on the shopping list on the fridge door. This is not a deep clean — you are not pulling shelves out or scrubbing. You are making sure Monday's cooking starts from a clean surface and a fridge you can see into. Renters' kitchens are usually small, which is an advantage here: two counters, one sink, one fridge — three minutes is the target block for a small flat that is already roughly under control."
         },
         {
           "h": "Minutes 9–12: bathroom and towels",
@@ -926,10 +926,10 @@
     "slug": "closing-shift-nightly-reset",
     "title": "The Closing Shift: 15-Minute Nightly Reset for Renters",
     "category": "Routines & Resets",
-    "excerpt": "Close your home like a café closes for the night: dishes done, counters wiped, living room reset, bag ready — 15 minutes, no drilling, no damage, under $25.",
+    "excerpt": "Close your home like a café closes for the night: dishes done, counters wiped, living room reset, bag ready — 15 minutes, no drilling, and a low-cost kit; whether adhesive items damage a surface depends on the exact product, surface, paint condition, loading and removal instructions.",
     "intro": "Cafés, shops and restaurants all close the same way: one person does a short closing shift — counters wiped, floor swept, everything ready for the morning — and the next day starts clean. Your flat deserves the same treatment. The Closing Shift is the nightly half of The 15-Minute Renter Reset, Tidy Nest's signature system for renters: fifteen minutes every evening, fifteen minutes every Sunday, no drilling, no damage to the flat, and nothing that costs more than $25. It is not cleaning. Cleaning is the weekend's job. The closing shift is resetting — putting the day back to zero so tomorrow starts from calm instead of from yesterday's dishes. Do it in order, stop when the timer rings, and wake up to a home that looks after you.",
     "body": {
-      "tip": "Do the shift at the same time every night — right after dinner works for most homes. Same time, same order, same timer: the routine becomes automatic in about two weeks, and automatic is the whole point.",
+      "tip": "Do the shift at the same time every night — right after dinner works for most homes. Same time, same order, same timer: give it a few weeks of same-time practice and it should start to feel routine.",
       "ideas": [
         {
           "h": "First, what a closing shift is — and why it works",
@@ -937,7 +937,7 @@
         },
         {
           "h": "Minutes 0–4: dishes — the sink must be empty",
-          "p": "Start at the sink, because a full sink is the loudest mess in a small home. Load the dishwasher or wash the dishes by hand, dry the rack, and wipe the sink itself — a clean empty sink makes the whole kitchen look done even before the counters are wiped. If you cook a big meal, soak the one pan while you eat, then wash it during the shift; a pan left soaking overnight is how kitchens stay messy until the weekend. Keep a drying mat or a small rack by the sink so clean dishes have one home and do not colonise the draining board. Four minutes is enough for one day's dishes in a small flat, and that is the point: the shift is sized for one day of living, not for a dinner party. If the dishes take longer than four minutes, the problem is not the shift — it is that yesterday's shift got skipped."
+          "p": "Start at the sink, because a full sink is the loudest mess in a small home. Load the dishwasher or wash the dishes by hand, dry the rack, and wipe the sink itself — a clean empty sink makes the whole kitchen look done even before the counters are wiped. If you cook a big meal, soak the one pan while you eat, then wash it during the shift; a pan left soaking overnight is how kitchens stay messy until the weekend. Keep a drying mat or a small rack by the sink so clean dishes have one home and do not colonise the draining board. Four minutes is the target for one day's dishes for a small household; larger households, or hand-washing a full sink, should extend the block, and that is the point: the shift is sized for one day of living, not for a dinner party. If the dishes take longer than four minutes, the problem is not the shift — it is that yesterday's shift got skipped."
         },
         {
           "h": "Minutes 4–7: wipe the counters and stovetop",
@@ -949,7 +949,7 @@
         },
         {
           "h": "Minutes 10–12: the entryway — shoes, keys, bags",
-          "p": "The entryway is the last room you see at night and the first room you see in the morning, so it gets two minutes of its own. Shoes into the cubby or onto the rack — one pair each, not the whole collection — coats on the hooks, keys on the hook or in the tray, and the bag you need tomorrow by the door. Mail goes into one tray, not onto the table; a tray is the difference between a pile and a system. If your entryway is just a corner by the door, the same rule applies in miniature: one hook, one tray, one shoe rack. Landlord-friendly, no drilling, nothing screwed into the wall — adhesive hooks and over-door racks do the whole job, and they come off clean when you move."
+          "p": "The entryway is the last room you see at night and the first room you see in the morning, so it gets two minutes of its own. Shoes into the cubby or onto the rack — one pair each, not the whole collection — coats on the hooks, keys on the hook or in the tray, and the bag you need tomorrow by the door. Mail goes into one tray, not onto the table; a tray is the difference between a pile and a system. If your entryway is just a corner by the door, the same rule applies in miniature: one hook, one tray, one shoe rack. Landlord-friendly, no drilling, nothing screwed into the wall — adhesive hooks and over-door racks do the whole job. Whether hooks remove without damage depends on the exact product, surface, paint condition, loading and removal instructions; check over-door racks still let the door close and pad contact points if needed."
         },
         {
           "h": "Minutes 12–15: set up for the morning",
@@ -957,7 +957,7 @@
         },
         {
           "h": "The renter rules: no drill, no damage, under $25",
-          "p": "The Closing Shift is built for renters, so it follows three rules that never change. First, no drill: everything the shift needs hangs, sticks, or rolls — over-door hooks, adhesive strips, tension rods, and a slim rolling cart. Second, no damage: if a hook or shelf cannot come off cleanly in ten minutes, it does not go on the wall, and your deposit stays yours. Photograph the walls when you move in, so you can prove what was already there. Third, under $25: the whole kit for this shift — a carry basket, a spray bottle, two cloths, a tray for keys and mail, and a set of adhesive hooks — costs less than a takeaway for two, and most of it you already own. The system is cheap on purpose. A reset routine that needs a $200 shopping trip is a routine you will never start, and a routine you never start does not keep a flat tidy."
+          "p": "The Closing Shift is built for renters, so it follows three rules that never change. First, no drill: everything the shift needs hangs, sticks, or rolls — over-door hooks, adhesive strips, tension rods, and a slim rolling cart. Second, do not assume no damage: whether an adhesive hook damages a surface depends on the exact product, surface, paint condition, loading and removal instructions. Use hooks only within the maker's weight limit, on sound painted surfaces, remove them by slow stretch-release exactly as instructed, and test one hook in a hidden place before committing; weak or fresh paint can still be damaged, and no method can promise a protected deposit. Photograph the walls when you move in, so you can prove what was already there. Third, under $25: the whole kit for this shift — a carry basket, a spray bottle, two cloths, a tray for keys and mail, and a set of adhesive hooks — each item is low-cost — check current local prices — and most of it you already own. The system is cheap on purpose. A reset routine that needs an expensive shopping trip is a routine you will never start, and a routine you never start does not keep a flat tidy."
         },
         {
           "h": "What if I get home late? And what if I live with roommates?",

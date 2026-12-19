@@ -1,4 +1,5 @@
 import Link from "next/link";
+import SocialShare from "@/components/SocialShare";
 
 export function Footer() {
   return (
@@ -11,6 +12,7 @@ export function Footer() {
               Small-space and renter-friendly home organization: clear steps, measured sizes, honest
               prices, and a free checklist in every post.
             </p>
+            <SocialShare compact label="Share with friends" />
           </div>
           <div className="col">
             <h4>Explore</h4>

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { SITE_URL, type Post } from "@/lib/supabase";
+import SocialShare from "@/components/SocialShare";
 
 interface ArticleActionsProps {
   post: Post;
@@ -84,6 +85,12 @@ export function ArticleActions({ post }: ArticleActionsProps) {
         <Link className="btn ghost" href="/">
           ← All ideas
         </Link>
+        <SocialShare
+          title={post.title}
+          url={postUrl}
+          description={post.short}
+          onToast={showToast}
+        />
       </div>
 
       <div className={`toast${toastMsg ? " show" : ""}`} role="status" aria-live="polite">

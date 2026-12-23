@@ -157,7 +157,12 @@ export const getPosts = cache(async (): Promise<Post[]> => {
     if (error || !data || data.length === 0) {
       return getFallbackPosts();
     }
-    return (data as PostRow[]).map(mapRow);
+    const dbPosts = (data as PostRow[]).map(mapRow);
+    const dbSlugs = new Set(dbPosts.map((p) => p.slug));
+    const extra = getFallbackPosts().filter((p) => !dbSlugs.has(p.slug));
+    return [...dbPosts, ...extra].sort(
+      (a, b) => a.featured_order - b.featured_order
+    );
   } catch {
     return getFallbackPosts();
   }

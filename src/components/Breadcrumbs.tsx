@@ -29,7 +29,7 @@ export default function Breadcrumbs({
         "@type": "ListItem",
         position: 2,
         name: category,
-        item: `${siteUrl}/#${encodeURIComponent(category.toLowerCase())}`,
+        item: siteUrl,
       },
       {
         "@type": "ListItem",
